@@ -8,8 +8,19 @@ public class EstructuraEstatica {
         int suma = a + b;
         int resta = a -b;
 
+        double multiplicacion = a * b;
+        
+        double division = a / b;
+        //long c = 30000000000000L;
+
         System.out.println("la suma es:" + suma);
         System.out.println("la resta es:" + resta);
+        System.out.println("la multiplicación es:" + multiplicacion);
+        System.out.println("la division es:" + division);
+
+        
+        
+        //opitional Division = a/b
 
     }
 }
