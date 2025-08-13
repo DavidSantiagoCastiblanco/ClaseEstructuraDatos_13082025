@@ -25,5 +25,13 @@ public class EstructuraEstatica {
         char n = 'A';
         String palabra = "hola";
 
+        char t = 'H';
+        char p = 'o';
+        char j = 'l';
+        char s = 'a';
+
+        //String concatenar = "t + p + j + s";
+
+
     }
 }

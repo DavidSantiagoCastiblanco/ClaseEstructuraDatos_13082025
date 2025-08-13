@@ -15,3 +15,9 @@ print(division)
 palabra = "hola"
 for i in palabra:
     print (i)
+
+r = "H"
+g = "O"
+f = "L"
+m = "A"
+print(r + g + f + m)
