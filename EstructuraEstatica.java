@@ -22,5 +22,8 @@ public class EstructuraEstatica {
         
         //opitional Division = a/b
 
+        char n = 'A';
+        String palabra = "hola";
+
     }
 }

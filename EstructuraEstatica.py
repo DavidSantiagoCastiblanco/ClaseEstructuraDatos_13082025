@@ -11,3 +11,7 @@ print(suma)
 print(resta)
 print(multiplicacion)
 print(division)
+
+palabra = "hola"
+for i in palabra:
+    print (i)
