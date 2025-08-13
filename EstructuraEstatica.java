@@ -32,6 +32,10 @@ public class EstructuraEstatica {
 
         //String concatenar = "t + p + j + s";
 
+        Boolean q = true;
+        Boolean v = false;
+        
+
 
     }
 }
